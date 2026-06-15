@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matdar-Abhilekh | National Voter Activity & History Portal</title>
+  <meta name="description" content="Access and verify your official Indian voting and election participation history securely using your EPIC credentials.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- National Flag Colors Accent Strip -->
+  <div class="flag-strip">
+    <div class="flag-saffron"></div>
+    <div class="flag-white"></div>
+    <div class="flag-green"></div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header>
+    <div class="container nav-wrapper">
+      <div class="logo">
+        <div class="logo-icon">
+          <!-- Central Ashoka Chakra-like element in miniature -->
+          <div class="chakra-spinner">
+            <div class="spoke"></div><div class="spoke"></div><div class="spoke"></div><div class="spoke"></div>
+            <div class="spoke"></div><div class="spoke"></div><div class="spoke"></div><div class="spoke"></div>
+            <div class="spoke"></div><div class="spoke"></div><div class="spoke"></div><div class="spoke"></div>
+          </div>
+        </div>
+        <div class="logo-text">
+          <h1 class="logo-title"><span class="saffron" data-en="Matdar" data-te="ఓటరు">Matdar</span><span class="green" data-en="Abhilekh" data-te="అభిలేఖ్">Abhilekh</span></h1>
+          <span class="logo-subtitle" data-en="Voter Activity & History Portal" data-te="ఓటరు కార్యాచరణ & చరిత్ర పోర్టల్">Voter Activity & History Portal</span>
+        </div>
+      </div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#" class="active" id="nav-home" data-en="Home" data-te="హోమ్">Home</a></li>
+          <li><a href="#" id="nav-verify" data-en="Search Voter" data-te="ఓటరు శోధన">Search Voter</a></li>
+          <li><a href="#" id="nav-features" data-en="About" data-te="గురించి">About</a></li>
+          <li><a href="#" id="nav-help" data-en="Help & FAQs" data-te="సహాయం & FAQs">Help & FAQs</a></li>
+        </ul>
+      </nav>
+      <!-- Bilingual Language Selector Controls -->
+      <div class="lang-selector-container">
+        <button id="lang-en" class="lang-btn active" onclick="setLanguage('en')">English</button>
+        <button id="lang-te" class="lang-btn" onclick="setLanguage('te')">తెలుగు</button>
+      </div>
+      <button class="btn btn-header-action" onclick="switchPanel('lookup')" data-en="Access Portal" data-te="పోర్టల్‌ను తెరువు">Access Portal</button>
+    </div>
+  </header>
+
+  <!-- Main Body Content -->
+  <main class="container main-content">
+
+    <!-- 1. LANDING PAGE PANEL -->
+    <section id="panel-landing" class="section-panel active">
+      <div class="hero-section">
+        <div class="hero-info">
+          <h1>
+            <span data-en="Track Your" data-te="మీ">Track Your</span> 
+            <span class="highlight" data-en="Democratic" data-te="ప్రజాస్వామ్య">Democratic</span> 
+            <span data-en="Journey." data-te="ప్రయాణాన్ని ట్రాక్ చేయండి.">Journey.</span>
+          </h1>
+          <p class="hero-subtitle" data-en="Welcome to the National Voter Activity & History Portal. Securely access, verify, and document your historical election participation. Enter your full name to view your official registration records and voter contribution timeline." data-te="జాతీయ ఓటరు కార్యాచరణ & చరిత్ర పోర్టల్‌కు స్వాగతం. మీ ఎలక్షన్ చరిత్రను సురక్షితంగా వీక్షించండి, ధృవీకరించండి మరియు భద్రపరుచుకోండి. మీ అధికారిక రిజిస్ట్రేషన్ రికార్డులను మరియు ఓటరు సహకార కాలక్రమాన్ని చూడటానికి మీ పూర్తి పేరును నమోదు చేయండి.">
+            Welcome to the National Voter Activity & History Portal. Securely access, verify, and document your historical election participation. Enter your full name to view your official registration records and voter contribution timeline.
+          </p>
+          <div class="cta-group">
+            <button class="btn btn-primary" onclick="switchPanel('lookup')">
+              <span data-en="Verify Your Voting History" data-te="మీ ఓటింగ్ చరిత్రను ధృవీకరించండి">Verify Your Voting History</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
+            <button class="btn btn-secondary" onclick="scrollToFeatures()">
+              <span data-en="Explore Features" data-te="ఫీచర్లను అన్వేషించండి">Explore Features</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Features Showcase Section -->
+      <div class="features-grid" id="features-section">
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+          </div>
+          <h3 class="feature-title" data-en="Registration Profile" data-te="రిజిస్ట్రేషన్ ప్రొఫైల్">Registration Profile</h3>
+          <p class="feature-desc" data-en="Retrieve and view all official registration details directly from the constituency voter roll registry." data-te="నియోజకవర్గ ఓటర్ల జాబితా రిజిస్ట్రీ నుండి నేరుగా అన్ని అధికారిక రిజిస్ట్రేషన్ వివరాలను పొందండి మరియు వీక్షించండి.">Retrieve and view all official registration details directly from the constituency voter roll registry.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          </div>
+          <h3 class="feature-title" data-en="Instant Search" data-te="తక్షణ శోధన">Instant Search</h3>
+          <p class="feature-desc" data-en="Search by your full name in either English or Telugu to query 200,000+ local voter registry entries." data-te="2,00,000 కంటే ఎక్కువ లోకల్ ఓటర్ల జాబితా రికార్డులను ప్రశ్నించడానికి ఇంగ్లీష్ లేదా తెలుగులో మీ పూర్తి పేరుతో శోధించండి.">Search by your full name in either English or Telugu to query 200,000+ local voter registry entries.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+          </div>
+          <h3 class="feature-title" data-en="Bilingual Support" data-te="ద్విభాషా మద్దతు">Bilingual Support</h3>
+          <p class="feature-desc" data-en="Toggle seamlessly between English, Telugu, or both languages to review and print registration details." data-te="రిజిస్ట్రేషన్ వివరాలను సమీక్షించడానికి మరియు ప్రింట్ చేయడానికి ఇంగ్లీష్, తెలుగు లేదా రెండు భాషల మధ్య సజావుగా మారండి.">Toggle seamlessly between English, Telugu, or both languages to review and print registration details.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SEARCH / LOOKUP PANEL -->
+    <section id="panel-lookup" class="section-panel">
+      <div class="lookup-section">
+        <div class="form-card">
+          <div class="form-header">
+            <h2 data-en="Voter Activity Verification" data-te="ఓటరు కార్యాచరణ ధృవీకరణ">Voter Activity Verification</h2>
+            <p data-en="Enter your full name to fetch your historical voting records from the Electoral Roll Database." data-te="ఎలక్టోరల్ రోల్ డేటాబేస్ నుండి మీ చారిత్రక ఓటింగ్ రికార్డులను పొందడానికి మీ పూర్తి పేరును నమోదు చేయండి.">Enter your full name to fetch your historical voting records from the Electoral Roll Database.</p>
+          </div>
+
+          <!-- Error Alert Banner -->
+          <div class="error-banner" id="error-banner">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="7.86 2 16.14 2 22 7.86 22 16.14 16.14 22 7.86 22 2 16.14 2 7.86 7.86 2"></polygon><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+            <span id="error-text" data-en="No matching records found. Please check spelling." data-te="సరిపోలే రికార్డులు కనుగొనబడలేదు. దయచేసి పేరు స్పెల్లింగ్ తనిఖీ చేయండి.">No matching records found. Please check spelling.</span>
+          </div>
+
+          <form id="voter-search-form" onsubmit="handleFormSubmit(event)">
+            <div class="input-grid single-input-grid">
+              <!-- Detail 1: Full Name -->
+              <div class="form-group form-group-full">
+                <label for="input-fullname" class="form-label">
+                  <span data-en="Full Name" data-te="పూర్తి పేరు">Full Name</span><span class="req">*</span>
+                </label>
+                <input 
+                  type="text" 
+                  id="input-fullname" 
+                  class="form-input" 
+                  data-en-placeholder="e.g. Badulla or బాదుల్లా" 
+                  data-te-placeholder="ఉదా. Badulla లేదా బాదుల్లా"
+                  placeholder="e.g. Badulla or బాదుల్లా" 
+                  required
+                >
+                <div class="form-note" data-en="Try searching for: Badulla, Dastagiri, Nagamma, Ramadevi, Tirupatamma" data-te="శోధించడానికి ప్రయత్నించండి: Badulla, Dastagiri, Nagamma, Ramadevi, Tirupatamma">Try searching for: Badulla, Dastagiri, Nagamma, Ramadevi, Tirupatamma</div>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-submit">
+                <span data-en="Fetch Voting History" data-te="ఓటింగ్ చరిత్రను పొందండి">Fetch Voting History</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </button>
+              <button type="button" class="btn btn-secondary" onclick="switchPanel('landing')" data-en="Cancel & Go Back" data-te="రద్దు చేసి వెనుకకు వెళ్ళండి">Cancel & Go Back</button>
+            </div>
+          </form>
+
+          <!-- Search Results List -->
+          <div id="search-results-container" class="search-results-container" style="display: none; margin-top: 30px;">
+            <h3 class="results-heading" style="border-bottom: 2px solid var(--color-border); padding-bottom: 10px; margin-bottom: 15px; font-family: 'Outfit', sans-serif;">
+              <span data-en="Matching Voter Records" data-te="సరిపోలిన ఓటరు రికార్డులు">Matching Voter Records</span> 
+              (<span id="results-count">0</span>)
+            </h3>
+            <p class="results-subheading" style="margin-bottom: 15px; color: var(--color-text-muted); font-size: var(--font-size-sm);" data-en="Please select your profile from the list below to load the electoral dashboard." data-te="ఎలక్టోరల్ డాష్‌బోర్డ్‌ను లోడ్ చేయడానికి దయచేసి క్రింది జాబితా నుండి మీ ప్రొఫైల్‌ను ఎంచుకోండి.">
+              Please select your profile from the list below to load the electoral dashboard.
+            </p>
+            <div class="results-list-wrapper" id="search-results-body">
+              <!-- Dynamically populated voter cards -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. VOTER DETAILS PANEL -->
+    <section id="panel-dashboard" class="section-panel">
+      <div class="detail-panel-header">
+        <button class="btn btn-secondary btn-back" onclick="switchPanel('lookup')">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+          <span data-en="Back to Results" data-te="ఫలితాలకు వెళ్ళండి">Back to Results</span>
+        </button>
+      </div>
+      
+      <div class="voter-card-container">
+        <div class="voter-detail-card" id="voter-detail-card-print">
+          <!-- Flag strip on card -->
+          <div class="flag-strip card-flag">
+            <div class="flag-saffron"></div>
+            <div class="flag-white"></div>
+            <div class="flag-green"></div>
+          </div>
+          
+          <div class="voter-card-header">
+            <div class="voter-card-emblem-group">
+              <div class="chakra-spinner card-chakra">
+                <div class="spoke"></div><div class="spoke"></div><div class="spoke"></div><div class="spoke"></div>
+                <div class="spoke"></div><div class="spoke"></div><div class="spoke"></div><div class="spoke"></div>
+                <div class="spoke"></div><div class="spoke"></div><div class="spoke"></div><div class="spoke"></div>
+              </div>
+              <div class="voter-card-title-text">
+                <h3 data-en="Electoral Registration Record" data-te="ఎలక్టోరల్ రిజిస్ట్రేషన్ రికార్డు">Electoral Registration Record</h3>
+                <p data-en="GOVERNMENT OF ANDHRA PRADESH" data-te="ఆంధ్రప్రదేశ్ ప్రభుత్వం">GOVERNMENT OF ANDHRA PRADESH</p>
+              </div>
+            </div>
+            <div class="voter-card-epic-box">
+              <span class="detail-label" data-en="EPIC NO." data-te="ఓటరు గుర్తింపు సంఖ్య">EPIC NO.</span>
+              <span class="epic-badge" id="display-epic">AP231570000606</span>
+            </div>
+          </div>
+          
+          <div class="voter-card-body">
+            <!-- Left Side: Profile Photo Icon & Core Personal Info -->
+            <div class="voter-card-left">
+              <div class="voter-avatar-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" stroke-linecap="round" stroke-linejoin="round"></path>
+                  <circle cx="12" cy="7" r="4" stroke-linecap="round" stroke-linejoin="round"></circle>
+                </svg>
+                <div class="verified-seal">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                  </svg>
+                </div>
+              </div>
+              
+              <div class="personal-field">
+                <span class="detail-label" data-en="Full Name" data-te="పూర్తి పేరు">Full Name</span>
+                <span class="detail-val" id="display-name">-</span>
+              </div>
+              
+              <div class="personal-field">
+                <span class="detail-label" id="display-relation-label" data-en="Relation Name" data-te="సంబంధం పేరు">Relation Name</span>
+                <span class="detail-val" id="display-relation">-</span>
+              </div>
+              
+              <div class="personal-sub-grid">
+                <div class="personal-field">
+                  <span class="detail-label" data-en="Age" data-te="వయస్సు">Age</span>
+                  <span class="detail-val" id="display-age">-</span>
+                </div>
+                <div class="personal-field">
+                  <span class="detail-label" data-en="Gender" data-te="లింగం">Gender</span>
+                  <span class="detail-val" id="display-gender">-</span>
+                </div>
+              </div>
+
+              <div class="personal-field">
+                <span class="detail-label" data-en="House Number" data-te="ఇంటి సంఖ్య">House Number</span>
+                <span class="detail-val" id="display-houseno">-</span>
+              </div>
+            </div>
+            
+            <!-- Right Side: Detailed Electoral Info -->
+            <div class="voter-card-right">
+              <div class="electoral-grid">
+                <div class="electoral-field">
+                  <span class="detail-label" data-en="Assembly Constituency" data-te="శాసనసభ నియోజకవర్గం">Assembly Constituency</span>
+                  <span class="detail-val" id="display-constituency">-</span>
+                </div>
+                <div class="electoral-field">
+                  <span class="detail-label" data-en="Polling Station / Booth" data-te="పోలింగ్ కేంద్రం / బూత్">Polling Station / Booth</span>
+                  <span class="detail-val" id="display-polling">-</span>
+                </div>
+                <div class="electoral-grid-row">
+                  <div class="electoral-field">
+                    <span class="detail-label" data-en="Part Number" data-te="భాగం సంఖ్య">Part Number</span>
+                    <span class="detail-val" id="display-partno">-</span>
+                  </div>
+                  <div class="electoral-field">
+                    <span class="detail-label" data-en="Serial Number in Part" data-te="భాగంలో క్రమ సంఖ్య">Serial Number in Part</span>
+                    <span class="detail-val" id="display-serialinpart">-</span>
+                  </div>
+                </div>
+                <div class="electoral-grid-row">
+                  <div class="electoral-field">
+                    <span class="detail-label" data-en="Section Number" data-te="విభాగం సంఖ్య">Section Number</span>
+                    <span class="detail-val" id="display-sectionno">-</span>
+                  </div>
+                  <div class="electoral-field">
+                    <span class="detail-label" data-en="Roll Serial Number" data-te="ఓటర్ల జాబితా క్రమ సంఖ్య">Roll Serial Number</span>
+                    <span class="detail-val" id="display-slno">-</span>
+                  </div>
+                </div>
+                <div class="electoral-field">
+                  <span class="detail-label" data-en="District" data-te="జిల్లా">District</span>
+                  <span class="detail-val" id="display-district">-</span>
+                </div>
+                <div class="electoral-field">
+                  <span class="detail-label" data-en="State" data-te="రాష్ట్రం">State</span>
+                  <span class="detail-val" id="display-state">-</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="voter-card-footer">
+            <div class="footer-seal-text">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+              <span data-en="Official Electoral Roll Record • Verified Live" data-te="అధికారిక ఎలక్టోరల్ రోల్ రికార్డు • ప్రత్యక్షంగా ధృవీకరించబడింది">Official Electoral Roll Record • Verified Live</span>
+            </div>
+            <div class="footer-timestamp" id="display-timestamp"></div>
+          </div>
+        </div>
+        
+        <div class="card-action-buttons">
+          <button class="btn btn-primary btn-print" onclick="window.print()">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+            <span data-en="Print Voter Record" data-te="ఓటరు రికార్డును ప్రింట్ చేయి">Print Voter Record</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Loader Overlay (Triggered on search submission) -->
+  <div class="loader-overlay" id="search-loader">
+    <div class="chakra-loader">
+      <div class="chakra-loader-inner"></div>
+    </div>
+    <p class="loader-text" id="loader-label" data-en="Verifying Electoral Database..." data-te="ఎలక్టోరల్ డేటాబేస్ను ధృవీకరిస్తోంది...">Verifying Electoral Database...</p>
+  </div>
+
+  <!-- Modals completely removed -->
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="logo-icon" style="background: var(--color-white); border-color: var(--color-saffron);">
+            <div class="chakra-spinner" style="border-color: var(--color-navy);">
+              <div class="spoke"></div><div class="spoke"></div><div class="spoke"></div><div class="spoke"></div>
+              <div class="spoke"></div><div class="spoke"></div><div class="spoke"></div><div class="spoke"></div>
+              <div class="spoke"></div><div class="spoke"></div><div class="spoke"></div><div class="spoke"></div>
+            </div>
+          </div>
+          <span class="footer-logo-text"><span class="saffron" data-en="Matdar" data-te="ఓటరు">Matdar</span> <span data-en="Abhilekh" data-te="అభిలేఖ్">Abhilekh</span></span>
+        </div>
+        <p class="footer-desc" data-en="Official simulation portal for voting history documentation. Built with national pride to emphasize public awareness, digital tracking of voting history, and citizen integrity verification." data-te="ఓటింగ్ చరిత్ర డాక్యుమెంటేషన్ కోసం అధికారిక సిమ్యులేషన్ పోర్టల్. ప్రజా అవగాహన, డిజిటల్ ఓటింగ్ చరిత్ర ట్రాకింగ్ మరియు ఓటరు సమగ్రత ధృవీకరణ కోసం నిర్మించబడింది.">
+          Official simulation portal for voting history documentation. Built with national pride to emphasize public awareness, digital tracking of voting history, and citizen integrity verification.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="footer-title" data-en="Navigation Links" data-te="నావిగేషన్ లింకులు">Navigation Links</h4>
+        <ul class="footer-links">
+          <li><a href="#" onclick="switchPanel('landing')" data-en="Home Dashboard" data-te="హోమ్ డాష్‌బోర్డ్">Home Dashboard</a></li>
+          <li><a href="#" onclick="switchPanel('lookup')" data-en="Verify Record History" data-te="రికార్డు చరిత్రను ధృవీకరించు">Verify Record History</a></li>
+          <li><a href="#" onclick="scrollToFeatures()" data-en="Platform Features" data-te="ఫీచర్లు">Platform Features</a></li>
+          <li><a href="#" onclick="alert('Help line services are simulated for demonstration.')" data-en="Technical Help desk" data-te="సాంకేతిక సహాయ డెస్క్">Technical Help desk</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-title" data-en="National Helplines" data-te="జాతీయ హెల్ప్‌లైన్లు">National Helplines</h4>
+        <div class="footer-info-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-saffron)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          <div>
+            <strong data-en="Voter Helpline Number:" data-te="ఓటరు హెల్ప్‌లైన్ సంఖ్య:">Voter Helpline Number:</strong><br>
+            <span data-en="Toll-Free 1950 (Official helpline)" data-te="టోల్-ఫ్రీ 1950 (అధికారిక హెల్ప్‌లైన్)">Toll-Free 1950 (Official helpline)</span>
+          </div>
+        </div>
+        <div class="footer-info-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-saffron)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          <div>
+            <strong data-en="General Inquiries:" data-te="సాధారణ విచారణలు:">General Inquiries:</strong><br>
+            support-abhilekh@eci.nic.in
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p data-en="© 2026 Matdar-Abhilekh | National Voter Activity & History Portal. Under simulated local database testing." data-te="© 2026 మతదార్-అభిలేఖ్ | జాతీయ ఓటరు కార్యాచరణ & చరిత్ర పోర్టల్. సిమ్యులేటెడ్ లోకల్ డేటాబేస్ టెస్టింగ్ కింద ఉంది.">© 2026 Matdar-Abhilekh | National Voter Activity & History Portal. Under simulated local database testing.</p>
+    </div>
+  </footer>
+
+  <!-- Code Script Files -->
+  <script src="app.js"></script>
+</body>
+</html>
